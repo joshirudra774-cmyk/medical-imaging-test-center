@@ -4,86 +4,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medical Imaging Test Center</title>
+    <title>Medical Imaging Test Center - Pricing</title>
 
     <style>
         * {
             box-sizing: border-box;
-            margin: 0;
-            padding: 0;
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #f3f6fb;
-            color: #172033;
-            padding: 30px 16px;
+            margin: 0;
+            padding: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f1f5f9;
+            color: #10243e;
         }
 
         .container {
-            max-width: 850px;
-            margin: 40px auto;
-            background: white;
-            padding: 35px;
-            border-radius: 14px;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 42px 44px;
+            background: #ffffff;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
         }
 
         .tag {
-            color: #087f5b;
-            font-size: 12px;
+            color: #00966b;
+            font-size: 14px;
             font-weight: bold;
-            margin-bottom: 15px;
+            margin-bottom: 18px;
         }
 
         h1 {
-            font-size: 30px;
-            margin-bottom: 12px;
+            font-size: 38px;
+            margin: 0 0 18px;
+            color: #10243e;
         }
 
-        .subtitle {
-            color: #667085;
-            line-height: 1.6;
-            margin-bottom: 30px;
+        .description {
+            color: #64748b;
+            font-size: 20px;
+            line-height: 1.5;
+            margin-bottom: 38px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-        }
-
-        th,
-        td {
-            padding: 18px 14px;
-            text-align: left;
-            border-bottom: 1px solid #e7eaf0;
+            font-size: 20px;
         }
 
         th {
-            background: #f7f9fc;
+            background: #f1f5f9;
+            text-align: left;
+            padding: 21px 17px;
+        }
+
+        td {
+            padding: 23px 17px;
+            border-bottom: 1px solid #dce3ec;
         }
 
         .price {
-            color: #087f5b;
-            font-size: 20px;
+            color: #00966b;
+            font-size: 23px;
             font-weight: bold;
         }
 
         .notice {
-            margin-top: 25px;
-            padding: 15px;
-            background: #f0f7ff;
-            border-radius: 8px;
-            color: #475467;
-            font-size: 13px;
+            margin-top: 30px;
+            padding: 20px;
+            background: #eff6ff;
+            color: #315477;
+            border-radius: 12px;
             line-height: 1.6;
         }
 
         footer {
+            margin-top: 38px;
             text-align: center;
-            margin-top: 30px;
-            color: #98a2b3;
-            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 22px 15px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            .description {
+                font-size: 16px;
+            }
+
+            table {
+                font-size: 15px;
+            }
+
+            th,
+            td {
+                padding: 15px 8px;
+            }
         }
     </style>
 </head>
@@ -92,11 +115,11 @@
 
     <main class="container">
 
-        <div class="tag">DEMO WEBSITE · TEST DATA</div>
+        <div class="tag">DEMO WEBSITE - TEST DATA</div>
 
         <h1>Medical Imaging Test Center</h1>
 
-        <p class="subtitle">
+        <p class="description">
             Welcome to our medical imaging pricing page.
             Below are our sample self-pay imaging prices.
         </p>
@@ -111,19 +134,19 @@
             </thead>
 
             <tbody>
-                <tr data-service="MRI Brain" data-modality="MRI" data-currency="USD">
+                <tr>
                     <td>MRI Brain</td>
                     <td>MRI</td>
-                    <td class="price">$200</td>
+                    <td class="price">$250</td>
                 </tr>
 
-                <tr data-service="CT Scan" data-modality="CT" data-currency="USD">
+                <tr>
                     <td>CT Scan</td>
                     <td>CT</td>
                     <td class="price">$300</td>
                 </tr>
 
-                <tr data-service="X-Ray Chest" data-modality="XRAY" data-currency="USD">
+                <tr>
                     <td>X-Ray Chest</td>
                     <td>X-Ray</td>
                     <td class="price">$100</td>
@@ -132,9 +155,9 @@
         </table>
 
         <div class="notice">
-            These are fictional sample prices for software
-            testing only. This website is not a real medical
-            provider and does not offer medical services.
+            These are fictional sample prices for software testing only.
+            This website is not a real medical provider and does not offer
+            medical services.
         </div>
 
         <footer>
